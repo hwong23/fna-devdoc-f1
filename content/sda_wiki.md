@@ -1,34 +1,34 @@
-Implementar el Sistema Documental de Arquitectura (SDA) desde un conjunto de plantillas CSV tal que genere una Wiki FNA orientada a arquitectura de solución e ingeniería, y que actúe como capa de conocimiento, navegación y gobierno. El SDA es el fundamento del repositorio de arquitectura FNA y está constituido por catálogos, matrices, modelos Archimate, gobierno, trazabilidad.
+# Visión de la Wiki DevOps FNA y Arquitectura como Código
 
-Adicionalmente, la documentación del SDA es articula con Azure Wikis como mecanismo colaborativo de documentación y búsqueda inicial de información y elementos de trabajo.
+La Wiki DevOps es una capa de conocimiento institucional que expone el conocimiento de arquitectura y de sistemas, construida con base en el Sistema Documental de Arquitectura (SDA)[^1].
 
-# Sistema Documental de Arquitectura (SDA)
+La Wiki DevOps se convierte en la vista navegable del SDA y del repositorio de arquitectura.
 
-## Objetivo
+## Requisitos
 
-Proveer una Wiki institucional que concentre el conocimiento arquitectónico del FNA y permita:
+* Plantilla Catálogos SDA (ya las tenemos)
+* Plantilla Matrices SDA (ya las tenemos)
+* Modelos ArchiMate (ya las tenemos)
+* Azure Repos
+* Azure DevOps
+* Gobierno de Arquitectura (definición inicial, alinear con VP)
+
+## Relación Wiki DevOps FNA con el SDA
+
+La Wiki DevOps FNA complementa al SDA en tanto que provee un librería institucional que concentra el conocimiento arquitectónico de los proyectos TI del FNA y permite:
 
 * Consultar arquitectura de los sistemas del FNA de forma sencilla.
 * Mantener trazabilidad entre demanda, arquitectura, soluciones y operación.
 * Integrar Archi, Azure Repos, Azure DevOps y el SDA (repositorio de arquitectura).
 * Centralizar y servir como repositorio de conocimiento para arquitectura de soluciones, ingeniería, proveedores y arquitectura empresarial.
 
-# Estructura propuesta de la Wiki
+# Estructura Propuesta de la Wiki FNA
 
-## SDA - Sistema Documental de Arquitectura
+En concordancia con el SDA general, estos son los contenidos postulados para la Wiki FNA.
 
-Contenido:
+Esta propuesta se alinea con la estrategia de gobierno propuesta para Archi + Azure Repos y la gestión de arquitectura como código (AaC).
 
-Qué es el SDA.
-Alcance.
-Objetivos.
-Roles.
-Cómo navegar la documentación.
-Modelo de gobierno.
-
-Basado en la visión general y propósito del SDA.
-
-## 2. Gobierno de Arquitectura
+## Gobierno de Arquitectura
 
 ### Roles y Responsabilidades
 
@@ -41,16 +41,18 @@ Fábricas de Software
 
 Alineado con el modelo de gobierno definido para arquitectura e ingeniería.
 
-## 3. Arquitectura de Negocio
+## Arquitectura de Negocio
 
 Procesos
 Servicios
 Actores
 Value Streams
 
-## 4. Arquitectura de Aplicaciones
+## Arquitectura de Aplicaciones
 
-### 4.1 Catálogo de Sistemas
+### Catálogo de Sistemas
+
+Cada sistema tendrá una página propia dentro en la Wiki. La información proviene de la plantilla de sistemas.
 
 Página por cada sistema:
 
@@ -67,11 +69,11 @@ Diagramas
 
 La información puede alimentarse desde el catálogo de sistemas definido por el SDA.
 
-## 5. Arquitectura de Datos
+## Arquitectura de Datos
 
-### 5.1 Catálogo de Datos
+### Catálogo de Datos
 
-Para cada entidad:
+Para cada entidad de información consumida o producida:
 
 Definición
 Dueño del dato
@@ -84,15 +86,15 @@ Clasificación
 Calidad
 Linaje
 
-### 5.3 Flujos de Datos
+### Flujos de Datos
 
 Representación visual derivada de:
 
 matriz_flujos_datos
 
-## 6. Arquitectura Tecnológica
+## Arquitectura Tecnológica
 
-### 6.1 Catálogo Tecnológico
+### Catálogo Tecnológico
 
 Plataformas
 Bases de datos
@@ -100,21 +102,21 @@ Middleware
 Cloud
 Redes
 
-### 6.2 Estándares Tecnológicos
+### Estándares Tecnológicos
 
 Basado en la SIB:
 
 - Approved, Proposed, Provisional, Phasing-Out, Retired.
 
-## 7. Arquitectura de Integración
+## Arquitectura de Integración
 
-### 7.1 Mapa de Integraciones
+### Mapa de Integraciones
 
 Generado desde:
 
 matriz_integraciones
 
-### 7.2 Catálogo de API
+### Catálogo de API
 
 Por cada API:
 
@@ -127,9 +129,9 @@ Por cada API:
 
 La iniciativa de API Manager y la estrategia de apificación encajan directamente en esta sección.
 
-## 8. Arquitectura de Soluciones
+## Arquitectura de Soluciones
 
-### 8.1 Soluciones por iniciativa
+### Soluciones por iniciativa
 
 Cada iniciativa tendría:
 
@@ -141,7 +143,7 @@ Cada iniciativa tendría:
 - ADR
 - Repositorios
 
-### 8.2 Soluciones estratégicas
+### Soluciones estratégicas
 
 Ejemplos:
 
@@ -150,7 +152,7 @@ Ejemplos:
 - Modernización ESB
 - Sistema Documental Arq.
 
-### 9. Architecture Decision Records (ADR)
+### Architecture Decision Records (ADR)
 
 Registro de decisiones relevantes de cada transición.
 
@@ -179,7 +181,7 @@ Consecuencias
 
 La estrategia Archi + Azure Repos y ADR ya está contemplada en la documentación de Azure.
 
-## 10. Transiciones Arquitectónicas
+## Transiciones Arquitectónicas
 
 Basado en:
 
@@ -196,7 +198,7 @@ Para cada iniciativa:
 - Riesgos
 - PUnto de control / Criterios de transición (gates)
 
-## 11. Brechas y Roadmap
+## Brechas y Roadmap
 
 Basado en:
 
@@ -210,7 +212,7 @@ Por dominio
 - Tecnología
 - Gobierno
 
-## 13. Conocimiento Operacional
+## Conocimiento Operacional
 
 Documentación operativa como:
 
@@ -218,7 +220,7 @@ Documentación operativa como:
 - Guías
 - Procedimientos
 
-## 14. Proveedores y Compliance
+## Proveedores y Compliance
 
 Entregables SDA
 
@@ -234,10 +236,11 @@ Entregables SDA
 - Datos
 - Gobierno
 
-## Recomendación tecnológica
+## Recomendación Tecnológica
 
 La implementación elegida es:
 
+```
 Azure DevOps Wiki
 │
 ├── Gobierno
@@ -251,13 +254,17 @@ Azure DevOps Wiki
 ├── Roadmap
 ├── Patrones
 └── Operación
+```
 
-Con:
+Complementado con:
 
-Archi para modelado.
-Azure Repos para versionamiento.
-Azure Wiki para conocimiento.
-Azure Boards para trazabilidad.
-Pull Requests para aprobación documental.
+* Archi para modelado.
+* Azure Repos para versionamiento.
+* Azure Wiki para conocimiento.
+* Azure Boards para trazabilidad.
+* Pull Requests para aprobación documental.
 
 Esta propuesta se alinea con la estrategia de gobierno propuesta para Archi + Azure Repos y la gestión de arquitectura como código (AaC).
+
+[^1]: Implementar el Sistema Documental de Arquitectura (SDA) desde un conjunto de plantillas CSV tal que genere una Wiki FNA orientada a arquitectura de solución e ingeniería, y que actúe como capa de conocimiento, navegación y gobierno. El SDA es el fundamento del repositorio de arquitectura FNA y está constituido por catálogos, matrices, modelos Archimate, gobierno, trazabilidad.
+Adicionalmente, la documentación del SDA es articula con Azure Wikis como mecanismo colaborativo de documentación y búsqueda inicial de información y elementos de trabajo.
