@@ -147,6 +147,29 @@ La combinación de catálogos y matrices permite:
 - registrar evolución temporal de los activos,
 - y asociar brechas con soluciones, dependencias y mecanismos de gobierno.
 
+### 3.4 Análisis relacional del SDA por proyecto
+
+El SDA ahora dispone de una capacidad de análisis relacional que transforma los catálogos y matrices de un proyecto en entregables de trazabilidad reproducibles y revisables.
+
+Esta capacidad utiliza como fuente principal las columnas de referencia marcadas con `->` en la guía metodológica del SDA —por ejemplo, asociaciones entre datos, sistemas, integraciones, requerimientos y work packages— y conserva los identificadores ABB/SBB, los estados de transición y las evidencias documentales.
+
+Los beneficios principales son:
+
+- **Trazabilidad de punta a punta:** permite relacionar datos lógicos y físicos, sistemas de origen y consumidores, servicios, tecnología, integraciones, requerimientos y brechas.
+- **Identificación temprana de brechas:** revela identificadores sin correspondencia, relaciones ausentes, componentes sin estado objetivo, acciones sin work package o criterios de salida pendientes.
+- **Apoyo a la toma de decisiones:** resume dependencias, riesgos de migración, reconciliación e integridad, y permite priorizar acciones de gobierno.
+- **Separación explícita de evidencia e hipótesis:** las relaciones verificadas se distinguen de las relaciones inferidas por afinidad semántica o patrones aplicables; estas últimas se presentan como hipótesis con nivel de confianza y validación requerida.
+- **Resultados independientes por proyecto:** cada análisis se origina en una subcarpeta documental de `entrada/` y genera un informe con el nombre del proyecto como sufijo, evitando la mezcla de evidencias entre iniciativas.
+- **Mayor control y auditoría:** los informes citan sus archivos, campos y registros de origen y marcan los datos no corroborados como `PENDIENTE_VALIDAR`.
+- **Repetibilidad y revisión:** el mismo procedimiento puede aplicarse a CRM, otro proyecto o nuevos entregables, produciendo documentos Markdown que pueden ser revisados, versionados y compartidos.
+
+La instrucción disponible soporta dos tipos de informe:
+
+- `analisis_relacioncatalogos_<proyecto>.md`: mapeo lógico y físico, servicios de información, relaciones verificadas e inferidas, y brechas de trazabilidad.
+- `analisis_transicion_<proyecto>.md`: evolución baseline/certificación/piloto/target, dominios afectados, migración, reconciliación, gobierno y brechas de transición.
+
+Para preparar los insumos, solicitar el análisis o interpretar sus resultados, consulte la [guía de uso del análisis relacional SDA](content/doc/guia_instruccion_analisisrelacional.md). La regla técnica se encuentra en [la instrucción del análisis relacional](content/.github/instructions/analisis-sda-relacional.instructions.md).
+
 ---
 
 ## 4. Catálogos del SDA
@@ -382,7 +405,7 @@ El SDA es el mecanismo de formalización y gobierno de la arquitectura empresari
 - la gestión de transiciones de arquitectura,
 - y la relación explícita entre brechas, soluciones y decisiones de gobierno.
 
-La combinación de TOGAF y ArchiMate permite que el repositorio no solo documente la arquitectura, sino que también la haga operativa, auditable y alineada con la estrategia de la empresa.
+La combinación de TOGAF y ArchiMate permite que el repositorio no solo documente la arquitectura, sino que también la haga operativa, auditable y alineada con la estrategia de la empresa. Además, el análisis relacional por proyecto potencia la trazabilidad y la calidad de la información, asegurando que cada elemento esté debidamente vinculado y validado a lo largo del tiempo.
 
 ---
 
