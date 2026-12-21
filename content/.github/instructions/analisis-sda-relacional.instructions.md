@@ -16,7 +16,7 @@ Esta instrucción aplica cuando el usuario solicite analizar archivos del Sistem
 - Para establecer relaciones, prioriza las columnas que la guía marca con una flecha en el nombre (`->`; reconoce también `-->` si esa variante aparece en la versión fuente). Estas columnas son las referencias relacionales explícitas del SDA.
 - Lee las plantillas solo para verificar la estructura esperada de cada archivo CSV o matriz. No sustituyen los datos reales contenidos en `entrada/<proyecto>/`.
 - No inventes datos ausentes ni uses ejemplos de las guías como hechos reales del caso. Las inferencias permitidas deben presentarse como hipótesis arquitectónicas, nunca como hechos verificados.
-- Si encuentras alguna inconsistencia relacional entre catálogos, matrices o documentos, marca el campo como `PENDIENTE_VALIDAR` y explica la evidencia faltante.
+- Si encuentras alguna inconsistencia relacional entre catálogos o matrices, marca el campo como `PENDIENTE_VALIDAR` y explica la evidencia faltante.
 - Si un dato no está disponible, escribe `PENDIENTE_VALIDAR` o deja el campo vacío según corresponda. Explica qué documento o campo permitiría resolver la brecha.
 
 ## Insumos esperados
